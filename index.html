@@ -5,97 +5,487 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://5junchen9.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Juncheng Wu | Xi'an Jiaotong University">
+  <meta property="og:title" content="Juncheng Wu (吴俊成) | Xi'an Jiaotong University">
+  <meta property="og:description" content="Undergraduate in Automation at Xi'an Jiaotong University working on embodied robot learning and AI for EDA (power integrity & multiphysics modeling).">
   <meta property="og:image" content="https://5junchen9.github.io/assets/portrait.png">
-  <title>Juncheng Wu | Xi'an Jiaotong University</title>
-  <meta name="description" content="Juncheng Wu studies robot learning, LiDAR–inertial localization and power integrity at Xi'an Jiaotong University.">
-  <link rel="stylesheet" href="assets/template/minimal-light.css">
+  <title>Juncheng Wu (吴俊成) | Xi'an Jiaotong University</title>
+  <meta name="description" content="Juncheng Wu — Undergraduate in Automation at Xi'an Jiaotong University. Research in robot learning, visual quadruped locomotion, LiDAR-inertial localization, and AI for EDA power integrity.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
-  <!-- Adapted from Minimal Light (CC0-1.0): github.com/yaoyao-liu/minimal-light -->
-  <div class="topbar" role="banner">
+
+  <header class="topbar" role="banner">
     <div class="topbar-inner">
-      <a class="brand" href="#top" aria-label="Back to top">JW</a>
-      <nav class="top-nav" aria-label="Primary navigation"><a href="#about">About</a><a href="#experience">Projects</a><a href="#research">Papers</a><a href="#contact">Contact</a></nav>
-    </div>
-  </div>
-  <div class="wrapper">
-    <header class="profile">
-      <a class="portrait-link" href="#about" aria-label="About Juncheng Wu"><img class="portrait" src="assets/portrait.png" width="200" height="250" alt="Juncheng Wu"></a>
-      <div class="identity">
-        <h1>Juncheng Wu <span lang="zh">吴俊成</span></h1>
-        <p class="position">Undergraduate in Automation</p>
-        <p class="affiliation">Xi'an Jiaotong University</p>
-        <a class="email" href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a>
-        <div class="profile-links" aria-label="Main links"><a class="primary" href="assets/JunCheng_Wu_CV.pdf" title="CV (PDF, Chinese, December 2026)" hreflang="zh-CN" type="application/pdf" target="_blank" rel="noreferrer">CV</a><a href="mailto:juncheng.wu@stu.xjtu.edu.cn">Email</a><a href="https://github.com/5junchen9" target="_blank" rel="noreferrer">GitHub</a></div>
-      </div>
-      <p class="profile-note">Robot learning<br>and power integrity.</p>
-    </header>
-    <section class="main-content">
-      <div class="intro" id="about">
-        <h2>About me</h2>
-        <p>I am an undergraduate in <strong>Automation at Xi'an Jiaotong University</strong>. I study how learning systems adapt to changes in their physical environment.</p>
-        <p id="interests">In robotics, I study how a quadruped keeps its footing when depth frames arrive late or go missing. In electronic design, I ask how well a model can locate power hotspots when the layout or load changes.</p>
-      </div>
-      <div id="experience" class="content-block">
-        <div class="section-heading"><h2>Current projects</h2><span>December 2026</span></div>
-        <article class="experience-row">
-          <h3>Learning to climb stairs with depth and proprioception</h3>
-          <p class="experience-affiliation">Quadruped locomotion · ROBOCON, Xi'an Jiaotong University</p>
-          <p>I use DAgger and PPO to train a quadruped to negotiate obstacles in MuJoCo. I replay matched trials with the same policy weights to study the effects of missing depth frames. Tracking foot contacts, joint limits and stops on the landing helps me pinpoint where a climb breaks down.</p>
-          <div class="skill-tags"><span>Reinforcement learning</span><span>MuJoCo</span><span>mjlab</span></div>
-        </article>
-        <article class="experience-row">
-          <h3>Voltage drop and via power in electronic packages</h3>
-          <p class="experience-affiliation">AI for EDA · Project member, Prof. Tsung-Yi Ho’s group<br>The Chinese University of Hong Kong · Since October 2026</p>
-          <p>I compare learned models with numerical solvers for power distribution networks. I measure errors in pad-to-pad voltage drop and power dissipation in individual vias, then check whether each model identifies the via that dissipates the most power. I also measure how much time goes into preparing a new layout before the first prediction.</p>
-          <div class="skill-tags"><span>Power integrity</span><span>Graph learning</span><span>Numerical methods</span></div>
-        </article>
-        <article class="experience-row">
-          <h3>LiDAR–inertial localization</h3>
-          <p>I integrated a MID-360 LiDAR with FAST-LIO2 in ROS 2. I replay recorded point clouds and inertial measurements, pair poses by scan time and compare the reconstructed trajectory with the one recorded during field walks.</p>
-          <div class="skill-tags"><span>ROS 2</span><span>FAST-LIO2</span><span>Sensor fusion</span></div>
-        </article>
-      </div>
-      <div id="research" class="content-block">
-        <div class="section-heading"><h2>Publications &amp; manuscripts</h2></div>
-        <article class="paper featured">
-          <div class="paper-meta"><span class="badge">Manuscript</span><span>AAAI 2027 submission</span></div>
-          <h3>FlowFerry: Generating and Evaluating Platform Native Workflows beyond Static Evaluation</h3>
-          <p class="authors">Yiheng Bian, Jiayou Zhang, <strong>JunCheng Wu</strong>, Lingyun Wang, Jiancheng He, Yunpeng Song, Zhongmin Cai.</p>
-          <div class="paper-body">
-            <figure class="paper-figure"><a href="assets/impastool-overview.png" target="_blank" rel="noreferrer" aria-label="Enlarge overview from an earlier manuscript draft"><img src="assets/impastool-overview.png" width="742" height="271" alt="Earlier manuscript overview of planning, graph construction, and parameter instantiation."></a><figcaption>Framework overview · earlier draft</figcaption></figure>
-            <p class="paper-summary">Generating platform-native workflows requires consistent control flow, data dependencies, and parameter bindings. This work uses staged generation and evaluates the resulting workflows through execution.</p>
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">JW</span>
+        <span data-en="Juncheng Wu" data-zh="吴俊成">Juncheng Wu</span>
+      </a>
+      <div class="topbar-right">
+        <nav class="top-nav" aria-label="Primary navigation">
+          <a href="#about" data-en="About" data-zh="简介">About</a>
+          <a href="#research" data-en="Research" data-zh="研究经历">Research</a>
+          <a href="#publications" data-en="Publications" data-zh="论文成果">Publications</a>
+          <a href="#education" data-en="Education" data-zh="教育背景">Education</a>
+          <a href="#honors" data-en="Honors" data-zh="竞赛荣誉">Honors</a>
+        </nav>
+        <div class="topbar-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switch">
+            <button type="button" data-set-lang="en" class="active">EN</button>
+            <button type="button" data-set-lang="zh">中文</button>
           </div>
-          <div class="contribution"><span>My contribution</span><p>Multi-model baseline evaluation on 784 Apple Shortcuts samples, covering direct-code and direct-JSON generation, with structural, control-flow, and simulated-execution evaluation.</p></div>
-        </article>
-        <article class="paper published">
-          <div class="paper-meta"><span class="badge published-badge">Published</span><span>IIR TPTPR 2025 · Conference paper</span></div>
-          <h3><a href="https://doi.org/10.18462/IIR.TPTPR2025.1120" target="_blank" rel="noreferrer">Monitoring the Transient Concentration of Refrigerant in Oil Using Ultrasonic TOF Method</a></h3>
-          <p class="authors">Che Wang, <strong>JunCheng Wu</strong>, Jianhua Wu.</p>
-          <p class="publication-venue">7th IIR Conference on Thermophysical Properties and Transfer Processes of Refrigerants</p>
-          <p class="paper-summary">Ultrasonic time-of-flight measurement for tracking transient refrigerant concentration in oil.</p>
-          <div class="contribution"><span>My contribution</span><p>Theoretical validation of the experimental apparatus and construction and setup of the experimental instruments.</p></div>
-          <div class="paper-actions"><a class="paper-button" href="https://doi.org/10.18462/IIR.TPTPR2025.1120" target="_blank" rel="noreferrer">Read paper</a><span class="doi-note">DOI: 10.18462/IIR.TPTPR2025.1120</span></div>
-        </article>
+          <a class="nav-cv" href="assets/JunCheng_Wu_CV.pdf" target="_blank" rel="noreferrer" data-en="CV (PDF)" data-zh="简历 PDF">CV (PDF)</a>
+        </div>
       </div>
-      <div id="education" class="content-block education">
-        <div class="section-heading"><h2>Education</h2></div>
-        <div class="education-row"><div><h3>Xi'an Jiaotong University</h3><p>B.Eng. in Automation</p></div><span>Expected June 2028</span></div>
-        <p class="education-rank">2025–2026 academic year · Average 93.32 · Rank 10/188</p>
-        <p>Previously studied Energy and Power Engineering at Xi'an Jiaotong University (2023–2025).</p>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <!-- Sticky Left Profile Rail -->
+    <aside class="profile-rail">
+      <div class="portrait-frame">
+        <img class="portrait" src="assets/portrait.png" width="216" height="270" alt="Portrait of Juncheng Wu">
       </div>
-      <div class="content-block education" id="honors">
-        <div class="section-heading"><h2>Selected honors</h2></div>
-        <ul class="honors">
-          <li><strong>National First Prize</strong> · Challenge Cup, Artificial Intelligence Track, 2026</li>
-          <li><strong>Provincial Gold Award</strong> · Student Innovation and Entrepreneurship Competition, 2026</li>
-          <li><strong>Third Prize</strong> · Chinese Mathematics Competitions, 2025</li>
+
+      <div class="identity">
+        <h1>Juncheng Wu</h1>
+        <span class="zh-name" lang="zh">吴俊成</span>
+        <p class="role-line" data-en="B.Eng. Candidate in Automation" data-zh="自动化专业本科生">B.Eng. Candidate in Automation</p>
+        <p class="affil-line" data-en="Xi'an Jiaotong University (C9)" data-zh="西安交通大学 · 电信学部自动化学院">Xi'an Jiaotong University (C9)</p>
+        <div class="email-row">
+          <a class="email-link" href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a>
+          <button type="button" class="copy-btn" id="copy-email" data-en="Copy" data-zh="复制">Copy</button>
+        </div>
+      </div>
+
+      <div class="profile-links" aria-label="Primary links">
+        <a class="pill-btn primary" href="assets/JunCheng_Wu_CV.pdf" target="_blank" rel="noreferrer" title="CV (PDF, Chinese, Dec 2026)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-en="CV (PDF)" data-zh="个人简历">CV (PDF)</span>
+        </a>
+        <a class="pill-btn" href="https://github.com/5junchen9" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="pill-btn" href="mailto:juncheng.wu@stu.xjtu.edu.cn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span data-en="Email" data-zh="发邮件">Email</span>
+        </a>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-card-title" data-en="Academic Snapshot" data-zh="学业概况">Academic Snapshot</div>
+        <div class="stat-grid">
+          <div class="stat-item">
+            <strong>93.32</strong>
+            <span data-en="2025–26 Average" data-zh="2025–26 学年均分">2025–26 Average</span>
+          </div>
+          <div class="stat-item">
+            <strong>10 / 188</strong>
+            <span data-en="Major Rank" data-zh="专业排名">Major Rank</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-card-title" data-en="Research Interests" data-zh="研究兴趣">Research Interests</div>
+        <div class="interest-list">
+          <span data-en="Quadruped RL" data-zh="四足强化学习">Quadruped RL</span>
+          <span data-en="Visual Locomotion" data-zh="视觉运动控制">Visual Locomotion</span>
+          <span data-en="AI for EDA" data-zh="AI4EDA">AI for EDA</span>
+          <span data-en="Power Integrity" data-zh="电源完整性">Power Integrity</span>
+          <span data-en="Physics-Informed ML" data-zh="物理约束学习">Physics-Informed ML</span>
+          <span data-en="LiDAR–Inertial SLAM" data-zh="激光惯性定位">LiDAR–Inertial SLAM</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Right Column -->
+    <main class="main-col">
+
+      <!-- About -->
+      <section id="about">
+        <div class="section-head">
+          <h2 data-en="About Me" data-zh="个人简介">About Me</h2>
+          <span class="section-sub" data-en="Xi'an, China" data-zh="中国 · 西安">Xi'an, China</span>
+        </div>
+        <div class="bio-text">
+          <p data-en="I am an undergraduate majoring in <strong>Automation at Xi'an Jiaotong University</strong> (expected June 2028). My research centers on <strong>learning systems grounded in physical structure</strong>—studying how neural policies and scientific machine learning models generalize reliably when geometry, sensing, or operating conditions shift."
+             data-zh="我是<strong>西安交通大学自动化专业</strong>本科生（预计 2028 年 6 月毕业）。我的研究聚焦于<strong>面向真实物理系统的机器学习与控制</strong>，关注当几何拓扑、感知输入或外部工况发生变化时，学习系统如何保持可靠的物理泛化能力。">
+            I am an undergraduate majoring in <strong>Automation at Xi'an Jiaotong University</strong> (expected June 2028). My research centers on <strong>learning systems grounded in physical structure</strong>—studying how neural policies and scientific machine learning models generalize reliably when geometry, sensing, or operating conditions shift.
+          </p>
+          <p data-en="I currently work across two complementary directions: <strong>visual locomotion and navigation for quadruped robots</strong> in XJTU ROBOCON, and <strong>multiphysics power integrity modeling for electronic packages</strong> as a remote research member in Prof. Tsung-Yi Ho's group at The Chinese University of Hong Kong (CUHK)."
+             data-zh="目前我并行推进两条互补主线：一是在西交 ROBOCON 团队研究<strong>四足机器人视觉运动控制与激光惯性定位</strong>；二是作为项目成员在香港中文大学（CUHK）<strong>何宗易（Tsung-Yi Ho）教授课题组</strong>研究面向电子封装与电路板的 <strong>AI for EDA 电源完整性与多物理场建模</strong>。">
+            I currently work across two complementary directions: <strong>visual locomotion and navigation for quadruped robots</strong> in XJTU ROBOCON, and <strong>multiphysics power integrity modeling for electronic packages</strong> as a remote research member in Prof. Tsung-Yi Ho's group at The Chinese University of Hong Kong (CUHK).
+          </p>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar-card">
+            <div class="pillar-kicker" data-en="Track 01 · Robotics" data-zh="主线一 · 具身控制">Track 01 · Robotics</div>
+            <h3 data-en="Visual Locomotion &amp; Localization" data-zh="四足视觉越障与雷达定位">Visual Locomotion &amp; Localization</h3>
+            <p data-en="Teacher–student depth policies (PPO + DAgger) under frame drops and contact disturbances, paired with ROS 2 LiDAR–inertial state estimation."
+               data-zh="围绕深度图缺帧、延迟与复杂地形接触，开展 PPO + DAgger 视觉运动控制，并结合 ROS 2 激光雷达与惯性里程计构建定位系统。">
+              Teacher–student depth policies (PPO + DAgger) under frame drops and contact disturbances, paired with ROS 2 LiDAR–inertial state estimation.
+            </p>
+          </div>
+          <div class="pillar-card alt">
+            <div class="pillar-kicker" data-en="Track 02 · AI4Science / EDA" data-zh="主线二 · AI for EDA">Track 02 · AI4Science / EDA</div>
+            <h3 data-en="Power Integrity &amp; Neural Operators" data-zh="封装电源完整性与物理神经算子">Power Integrity &amp; Neural Operators</h3>
+            <p data-en="Comparing physics-structured solvers and neural operators on pad-to-pad IR drop, via-level power hotspots, load shifts, and ECO edits across unseen layouts."
+               data-zh="系统对比物理结构化求解与神经算子，面向未见封装版图、换载与改版（ECO），评估端压降、逐孔发热热点与端到端推理延迟。">
+              Comparing physics-structured solvers and neural operators on pad-to-pad IR drop, via-level power hotspots, load shifts, and ECO edits across unseen layouts.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Current Research & Projects -->
+      <section id="research">
+        <div class="section-head">
+          <h2 data-en="Research Experience" data-zh="科研与工程经历">Research Experience</h2>
+          <span class="section-sub" data-en="Updated Dec 2026" data-zh="更新至 2026 年 12 月">Updated Dec 2026</span>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div class="project-top">
+              <h3 data-en="AI for EDA: Power Integrity &amp; Multiphysics Modeling in Electronic Packages" data-zh="AI for EDA：电子封装电源完整性与跨层级多物理场预测">AI for EDA: Power Integrity &amp; Multiphysics Modeling in Electronic Packages</h3>
+              <span class="project-time" data-en="Oct 2026 – Present" data-zh="2026.10 – 至今">Oct 2026 – Present</span>
+            </div>
+            <p class="project-affil" data-en="Project Member · Prof. Tsung-Yi Ho's Group, CUHK (Mentored by Dr. Siyuan Liang)" data-zh="项目成员 · 香港中文大学（CUHK）Tsung-Yi Ho 教授课题组（指导：梁思源博士）">Project Member · Prof. Tsung-Yi Ho's Group, CUHK (Mentored by Dr. Siyuan Liang)</p>
+            <p class="project-desc" data-en="Investigating cross-hierarchy Die–Package–PCB electro-thermal and power-integrity modeling, focusing on how learned operators and physics-structured numerical solvers generalize to unseen multilayer layouts."
+               data-zh="开展 Die–Package–PCB 跨层级电热与电源完整性建模研究，重点探索神经算子与物理结构化求解方法在未见多层封装版图上的泛化边界。">
+              Investigating cross-hierarchy Die–Package–PCB electro-thermal and power-integrity modeling, focusing on how learned operators and physics-structured numerical solvers generalize to unseen multilayer layouts.
+            </p>
+            <ul class="project-highlights">
+              <li data-en="<strong>Fine-grained evaluation:</strong> Jointly measure pad-to-pad voltage drop, per-via Joule dissipation, top-hotspot identification, load-shift redistribution, and full end-to-end CAD-to-prediction latency."
+                  data-zh="<strong>细粒度验收：</strong>联合评估端口压降、逐过孔焦耳发热、最热孔定位、换载重分配，以及包含完整原始 CAD 前处理在内的端到端推理耗时。">
+                <strong>Fine-grained evaluation:</strong> Jointly measure pad-to-pad voltage drop, per-via Joule dissipation, top-hotspot identification, load-shift redistribution, and full end-to-end CAD-to-prediction latency.
+              </li>
+              <li data-en="<strong>Cross-design &amp; multiphysics analysis:</strong> Benchmark neural operators (CNN, FNO, DeepONet, Transformer-based operators) against dimensionless physics-structured solvers across unseen topologies, load distributions, and thermal feedback."
+                  data-zh="<strong>跨版图与多物理场分析：</strong>在严格来源隔离的未见封装上，对照多种神经算子与无量纲物理结构化求解器，分析拓扑变化、负载分布与焦耳热温升对响应的影响。">
+                <strong>Cross-design &amp; multiphysics analysis:</strong> Benchmark neural operators (CNN, FNO, DeepONet, Transformer-based operators) against dimensionless physics-structured solvers across unseen topologies, load distributions, and thermal feedback.
+              </li>
+            </ul>
+            <div class="tag-row">
+              <span>Power Integrity</span><span>Neural Operators</span><span>Numerical Methods</span><span>Multiphysics</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <h3 data-en="Quadruped Reinforcement Learning &amp; Visual Locomotion Control" data-zh="四足机器人强化学习与视觉运动控制">Quadruped Reinforcement Learning &amp; Visual Locomotion Control</h3>
+              <span class="project-time" data-en="2025 – Present" data-zh="2025 – 至今">2025 – Present</span>
+            </div>
+            <p class="project-affil" data-en="ROBOCON Team, Xi'an Jiaotong University (Advised by Senior Eng. Dangchao Li)" data-zh="西安交通大学 ROBOCON 团队（导师：李党超高级工程师）">ROBOCON Team, Xi'an Jiaotong University (Advised by Senior Eng. Dangchao Li)</p>
+            <p class="project-desc" data-en="Developing robust terrain-crossing locomotion policies for ROBOCON 2027 in MuJoCo and mjlab, bridging privileged terrain-scanning teachers to onboard depth-plus-proprioception students."
+               data-zh="面向 ROBOCON 2027，在 MuJoCo 与 mjlab 中构建多地形仿真与课程训练框架，将地形真值教师策略蒸馏并微调为仅依赖机载深度相机与本体感知的部署侧视觉策略。">
+              Developing robust terrain-crossing locomotion policies for ROBOCON 2027 in MuJoCo and mjlab, bridging privileged terrain-scanning teachers to onboard depth-plus-proprioception students.
+            </p>
+            <ul class="project-highlights">
+              <li data-en="<strong>Curriculum &amp; visual distillation:</strong> Trained multi-terrain policies via PPO + DAgger with front-facing depth frames and proprioception, followed by PPO fine-tuning for foothold accuracy and post-obstacle recovery."
+                  data-zh="<strong>课程学习与视觉蒸馏：</strong>按坡度、台阶高度与沟壑宽度递进训练，采用 DAgger 蒸馏前视深度+本体视觉策略，并通过 PPO 微调改善落足精度与跨障恢复。">
+                <strong>Curriculum &amp; visual distillation:</strong> Trained multi-terrain policies via PPO + DAgger with front-facing depth frames and proprioception, followed by PPO fine-tuning for foothold accuracy and post-obstacle recovery.
+              </li>
+              <li data-en="<strong>Diagnostic replay &amp; sim performance:</strong> Replayed matched trials under delayed/missing depth frames to isolate contact failures; achieved <strong>55 cm wall climb</strong>, <strong>60 cm stepping stones</strong>, <strong>35° ramp</strong>, and <strong>80 cm gap</strong> traversal with ROS 2 / C++ 12-joint torque integration."
+                  data-zh="<strong>故障回放与仿真成绩：</strong>通过同权重配对回放定位缺帧与踏级失撑，并基于 ROS 2 / C++ 对接 12 关节力矩控制；分项仿真完成 <strong>55 cm 高墙翻越</strong>、<strong>60 cm 梅花桩</strong>、<strong>35° 坡道</strong>与 <strong>80 cm 沟壑</strong>。">
+                <strong>Diagnostic replay &amp; sim performance:</strong> Replayed matched trials under delayed/missing depth frames to isolate contact failures; achieved <strong>55 cm wall climb</strong>, <strong>60 cm stepping stones</strong>, <strong>35° ramp</strong>, and <strong>80 cm gap</strong> traversal with ROS 2 / C++ 12-joint torque integration.
+              </li>
+            </ul>
+            <div class="tag-row">
+              <span>PPO &amp; DAgger</span><span>MuJoCo</span><span>mjlab</span><span>ROS 2 / C++</span><span>Depth Perception</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <h3 data-en="LiDAR–Inertial Localization &amp; Mapping" data-zh="基于 MID-360 与 FAST-LIO2 的激光惯性定位建图">LiDAR–Inertial Localization &amp; Mapping</h3>
+              <span class="project-time">2026</span>
+            </div>
+            <p class="project-affil" data-en="Navigation Subgroup · XJTU ROBOCON Team" data-zh="视觉与导航小组 · 西安交通大学 ROBOCON 团队">Navigation Subgroup · XJTU ROBOCON Team</p>
+            <p class="project-desc" data-en="Integrated a Livox MID-360 solid-state LiDAR with FAST-LIO2 in ROS 2 for real-time robot localization. Replayed recorded point-cloud and IMU streams, aligning estimated poses by scan timestamp against field-walk trajectories."
+               data-zh="在 ROS 2 环境下完成 Livox MID-360 固态激光雷达驱动与 FAST-LIO2 融合部署，通过实采点云与 IMU 回放、按扫描时间对齐位姿，评估实地行走轨迹的定位一致性。">
+              Integrated a Livox MID-360 solid-state LiDAR with FAST-LIO2 in ROS 2 for real-time robot localization. Replayed recorded point-cloud and IMU streams, aligning estimated poses by scan timestamp against field-walk trajectories.
+            </p>
+            <div class="tag-row">
+              <span>ROS 2</span><span>FAST-LIO2</span><span>Livox MID-360</span><span>Sensor Fusion</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <h3 data-en="Ultrasonic Characterization &amp; Property Inversion of Refrigerant–Oil Mixtures" data-zh="制冷剂与润滑油混合物的超声表征与物性反演">Ultrasonic Characterization &amp; Property Inversion of Refrigerant–Oil Mixtures</h3>
+              <span class="project-time">2024 – 2025</span>
+            </div>
+            <p class="project-affil" data-en="Project Lead (Provincial Innovation Program) · Advised by Assoc. Prof. Che Wang, XJTU" data-zh="省级大创项目负责人 · 西安交通大学能动学院（导师：王澈副教授）">Project Lead (Provincial Innovation Program) · Advised by Assoc. Prof. Che Wang, XJTU</p>
+            <p class="project-desc" data-en="Built a non-invasive ultrasonic time-of-flight (TOF) measurement setup and led solubility and viscosity inversion modeling for R134a/PAG46 and R290/POE mixtures, validated via leave-one-out cross-validation across unseen temperature–pressure operating points. Resulted in a co-authored IIR TPTPR 2025 conference paper."
+               data-zh="参与搭建外贴式超声飞行时间（TOF）测量系统，主持 R134a/PAG46 与 R290/POE 两类体系的溶解度与黏度反演建模，采用留一交叉验证评估未见温压工况泛化能力，并以第二作者发表 IIR TPTPR 2025 国际会议论文。">
+              Built a non-invasive ultrasonic time-of-flight (TOF) measurement setup and led solubility and viscosity inversion modeling for R134a/PAG46 and R290/POE mixtures, validated via leave-one-out cross-validation across unseen temperature–pressure operating points. Resulted in a co-authored IIR TPTPR 2025 conference paper.
+            </p>
+            <div class="tag-row">
+              <span>Ultrasonic TOF</span><span>Inverse Modeling</span><span>Experimental Physics</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Publications -->
+      <section id="publications">
+        <div class="section-head">
+          <h2 data-en="Publications &amp; Manuscripts" data-zh="论文与在投成果">Publications &amp; Manuscripts</h2>
+          <span class="section-sub" data-en="2 works" data-zh="2 项成果">2 works</span>
+        </div>
+
+        <div class="paper-list">
+          <article class="paper-card is-manuscript">
+            <div class="paper-meta">
+              <span class="badge badge-ms" data-en="Manuscript" data-zh="在投论文">Manuscript</span>
+              <span class="paper-venue" data-en="AAAI 2027 Submission · Intelligent Interaction Lab, XJTU (Advised by Assoc. Prof. Yunpeng Song)" data-zh="AAAI 2027 投稿 · 西交智能交互实验室（导师：宋云鹏副教授）">AAAI 2027 Submission · Intelligent Interaction Lab, XJTU (Advised by Assoc. Prof. Yunpeng Song)</span>
+            </div>
+            <h3>FlowFerry: Generating and Evaluating Platform Native Workflows beyond Static Evaluation</h3>
+            <p class="paper-authors">Yiheng Bian, Jiayou Zhang, <strong>JunCheng Wu</strong>, Lingyun Wang, Jiancheng He, Yunpeng Song, Zhongmin Cai.</p>
+
+            <div class="paper-split">
+              <figure class="paper-fig" id="open-lightbox" title="Click to enlarge">
+                <img src="assets/impastool-overview.png" width="742" height="271" alt="FlowFerry framework overview">
+                <figcaption data-en="Framework overview (click to enlarge)" data-zh="框架概览（点击放大）">Framework overview (click to enlarge)</figcaption>
+              </figure>
+              <p class="paper-summary" data-en="Decouples high-level task planning from platform-specific action realization to compile natural-language instructions into executable native workflows, verified through control-flow and simulated-execution checks rather than static matching."
+                 data-zh="将自然语言任务规划与平台动作实现解耦，通过受约束中间表示编译为可执行原生工作流，并引入控制流分析与模拟执行验证用户意图是否真正实现。">
+                Decouples high-level task planning from platform-specific action realization to compile natural-language instructions into executable native workflows, verified through control-flow and simulated-execution checks rather than static matching.
+              </p>
+            </div>
+
+            <div class="contrib-box">
+              <span class="contrib-label" data-en="My Contribution" data-zh="个人贡献">My Contribution</span>
+              <p data-en="Conducted multi-model baseline evaluation across 784 Apple Shortcuts samples, comparing direct-code and direct-JSON generation with structural, control-flow, data-output, and simulated device-state verification."
+                 data-zh="基于 784 条 Apple Shortcuts 样本完成多模型基线评测，对比直接生成代码与直接生成 JSON 两种方案，并接入控制流分析与模拟执行评测，分别检验执行成功率、数据输出与设备状态正确性。">
+                Conducted multi-model baseline evaluation across 784 Apple Shortcuts samples, comparing direct-code and direct-JSON generation with structural, control-flow, data-output, and simulated device-state verification.
+              </p>
+            </div>
+
+            <div class="paper-actions">
+              <button type="button" class="action-chip" data-bib="bib-flowferry">BibTeX</button>
+            </div>
+            <div class="bibtex-box" id="bib-flowferry">
+              <button type="button" class="bibtex-copy" data-copy-bib="bib-flowferry">Copy</button>
+<pre>@misc{bian2026flowferry,
+  title  = {FlowFerry: Generating and Evaluating Platform Native Workflows beyond Static Evaluation},
+  author = {Bian, Yiheng and Zhang, Jiayou and Wu, JunCheng and Wang, Lingyun and He, Jiancheng and Song, Yunpeng and Cai, Zhongmin},
+  note   = {AAAI 2027 submission},
+  year   = {2026}
+}</pre>
+            </div>
+          </article>
+
+          <article class="paper-card is-published">
+            <div class="paper-meta">
+              <span class="badge badge-pub" data-en="Published" data-zh="已发表">Published</span>
+              <span class="paper-venue">IIR TPTPR 2025 · 7th IIR Conference on Thermophysical Properties &amp; Transfer Processes of Refrigerants</span>
+            </div>
+            <h3><a href="https://doi.org/10.18462/IIR.TPTPR2025.1120" target="_blank" rel="noreferrer">Monitoring the Transient Concentration of Refrigerant in Oil Using Ultrasonic TOF Method</a></h3>
+            <p class="paper-authors">Che Wang, <strong>JunCheng Wu</strong>, Jianhua Wu.</p>
+            <p class="paper-summary" data-en="Develops a non-invasive ultrasonic time-of-flight sensing method that combines acoustic-velocity, temperature, and pressure calibration to monitor transient refrigerant concentration in lubricating oil during charging."
+               data-zh="提出并验证基于外贴式超声飞行时间（TOF）的瞬态浓度监测方法，结合声速、温度与压力标定关系反演充注过程中润滑油内制冷剂的动态浓度变化。">
+              Develops a non-invasive ultrasonic time-of-flight sensing method that combines acoustic-velocity, temperature, and pressure calibration to monitor transient refrigerant concentration in lubricating oil during charging.
+            </p>
+
+            <div class="contrib-box">
+              <span class="contrib-label" data-en="My Contribution" data-zh="个人贡献">My Contribution</span>
+              <p data-en="Theoretical validation of the experimental apparatus, plus construction, integration, and calibration of the experimental measurement setup."
+                 data-zh="负责实验装置的理论验证，并参与外贴式超声测量实验台的搭建、联调与标定。">
+                Theoretical validation of the experimental apparatus, plus construction, integration, and calibration of the experimental measurement setup.
+              </p>
+            </div>
+
+            <div class="paper-actions">
+              <a class="action-chip" href="https://doi.org/10.18462/IIR.TPTPR2025.1120" target="_blank" rel="noreferrer" data-en="Read Paper ↗" data-zh="阅读论文 ↗">Read Paper ↗</a>
+              <button type="button" class="action-chip" data-bib="bib-tptpr">BibTeX</button>
+              <span class="doi-text">DOI: 10.18462/IIR.TPTPR2025.1120</span>
+            </div>
+            <div class="bibtex-box" id="bib-tptpr">
+              <button type="button" class="bibtex-copy" data-copy-bib="bib-tptpr">Copy</button>
+<pre>@inproceedings{wang2025monitoring,
+  title     = {Monitoring the Transient Concentration of Refrigerant in Oil Using Ultrasonic TOF Method},
+  author    = {Wang, Che and Wu, JunCheng and Wu, Jianhua},
+  booktitle = {7th IIR Conference on Thermophysical Properties and Transfer Processes of Refrigerants (TPTPR 2025)},
+  year      = {2025},
+  doi       = {10.18462/IIR.TPTPR2025.1120}
+}</pre>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education & Core Coursework -->
+      <section id="education">
+        <div class="section-head">
+          <h2 data-en="Education" data-zh="教育背景">Education</h2>
+          <span class="section-sub">XJTU · C9</span>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-row">
+            <h3 data-en="Xi'an Jiaotong University" data-zh="西安交通大学（C9，“双一流”）">Xi'an Jiaotong University</h3>
+            <span class="edu-time" data-en="Sep 2025 – Jun 2028 (Expected)" data-zh="2025.09 – 2028.06（预计）">Sep 2025 – Jun 2028 (Expected)</span>
+          </div>
+          <p class="edu-degree" data-en="B.Eng. in Automation · School of Automation Science and Engineering" data-zh="自动化专业本科（转专业）· 电子与信息学部自动化学院">B.Eng. in Automation · School of Automation Science and Engineering</p>
+          <div class="edu-meta">
+            <span class="edu-pill" data-en="2025–2026 Avg: 93.32" data-zh="2025–2026 学年均分：93.32">2025–2026 Avg: 93.32</span>
+            <span class="edu-pill" data-en="Major Rank: 10 / 188" data-zh="专业排名：10 / 188">Major Rank: 10 / 188</span>
+            <span class="edu-pill" data-en="XJTU Outstanding Student" data-zh="西交优秀学生 · 优秀学生干部">XJTU Outstanding Student</span>
+          </div>
+          <p class="edu-prev" data-en="Previously studied Energy and Power Engineering at Xi'an Jiaotong University (Sep 2023 – May 2025)."
+             data-zh="此前就读于西安交通大学能源与动力工程学院 · 能源与动力工程专业（2023.09 – 2025.05）。">
+            Previously studied Energy and Power Engineering at Xi'an Jiaotong University (Sep 2023 – May 2025).
+          </p>
+
+          <div class="coursework-wrap">
+            <div class="coursework-title" data-en="Selected Core Coursework" data-zh="代表性核心课程">Selected Core Coursework</div>
+            <div class="course-grid">
+              <div class="course-item"><span data-en="System Modeling &amp; Dynamics" data-zh="系统建模与动力学分析">System Modeling &amp; Dynamics</span><strong>99</strong></div>
+              <div class="course-item"><span data-en="Electric Circuits" data-zh="电路">Electric Circuits</span><strong>99</strong></div>
+              <div class="course-item"><span data-en="Analog Electronics" data-zh="模拟电子学基础">Analog Electronics</span><strong>99</strong></div>
+              <div class="course-item"><span data-en="Numerical Computation" data-zh="数值计算方法">Numerical Computation</span><strong>96</strong></div>
+              <div class="course-item"><span data-en="Data Structures &amp; Algorithms" data-zh="数据结构与算法">Data Structures &amp; Algorithms</span><strong>95</strong></div>
+              <div class="course-item"><span data-en="Probability &amp; Stochastic Proc." data-zh="概率统计与随机过程">Probability &amp; Stochastic Proc.</span><strong>93</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Honors -->
+      <section id="honors">
+        <div class="section-head">
+          <h2 data-en="Selected Honors &amp; Awards" data-zh="竞赛与荣誉">Selected Honors &amp; Awards</h2>
+        </div>
+
+        <ul class="honors-list">
+          <li class="honor-row">
+            <span class="honor-year">2026</span>
+            <div class="honor-body">
+              <span class="honor-tier national" data-en="National" data-zh="国家级">National</span>
+              <strong data-en="National First Prize" data-zh="全国一等奖">National First Prize</strong>
+              <span data-en=" · “Challenge Cup” Special Track in Artificial Intelligence" data-zh=" · “挑战杯”揭榜挂帅人工智能领域专项赛"> · “Challenge Cup” Special Track in Artificial Intelligence</span>
+            </div>
+          </li>
+          <li class="honor-row">
+            <span class="honor-year">2026</span>
+            <div class="honor-body">
+              <span class="honor-tier" data-en="Provincial" data-zh="省级">Provincial</span>
+              <strong data-en="Provincial Gold Award (National Finalist)" data-zh="省级金奖（晋级国赛）">Provincial Gold Award (National Finalist)</strong>
+              <span data-en=" · China International College Students' Innovation Competition" data-zh=" · 中国国际大学生创新大赛"> · China International College Students' Innovation Competition</span>
+            </div>
+          </li>
+          <li class="honor-row">
+            <span class="honor-year">2026</span>
+            <div class="honor-body">
+              <span class="honor-tier" data-en="Provincial" data-zh="省级">Provincial</span>
+              <strong data-en="Provincial Third Prize" data-zh="省级三等奖">Provincial Third Prize</strong>
+              <span data-en=" · National Undergraduate Electronics Design Contest &amp; Lanqiao Cup" data-zh=" · 全国大学生电子设计竞赛、蓝桥杯"> · National Undergraduate Electronics Design Contest &amp; Lanqiao Cup</span>
+            </div>
+          </li>
+          <li class="honor-row">
+            <span class="honor-year">2025</span>
+            <div class="honor-body">
+              <span class="honor-tier national" data-en="National" data-zh="国家级">National</span>
+              <strong data-en="Third Prize" data-zh="三等奖">Third Prize</strong>
+              <span data-en=" · Chinese Mathematics Competitions (CMC, Non-Math Group A)" data-zh=" · 全国大学生数学竞赛（非数学类 A 组）"> · Chinese Mathematics Competitions (CMC, Non-Math Group A)</span>
+            </div>
+          </li>
         </ul>
-      </div>
-      <div class="page-footer" id="contact"><p>Contact: <a href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a></p><p>Adapted from <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noreferrer">Minimal Light</a> · Updated December 2026</p></div>
-    </section>
+      </section>
+
+      <footer class="page-footer" id="contact">
+        <span><span data-en="Contact:" data-zh="联系邮箱：">Contact:</span> <a href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a></span>
+        <span data-en="© 2026 Juncheng Wu · Last updated Dec 2026" data-zh="© 2026 吴俊成 · 更新于 2026 年 12 月">© 2026 Juncheng Wu · Last updated Dec 2026</span>
+      </footer>
+    </main>
   </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Figure preview">
+    <div class="lightbox-head">
+      <span data-en="FlowFerry Framework Overview" data-zh="FlowFerry 框架概览">FlowFerry Framework Overview</span>
+      <button type="button" class="lightbox-close" id="close-lightbox" aria-label="Close">×</button>
+    </div>
+    <img src="assets/impastool-overview.png" alt="FlowFerry framework overview">
+  </dialog>
+
+  <script>
+    (function () {
+      "use strict";
+      let currentLang = "en";
+
+      function setLang(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+        document.querySelectorAll("[data-en][data-zh]").forEach(el => {
+          const val = el.dataset[lang];
+          if (val !== undefined) el.innerHTML = val;
+        });
+        document.querySelectorAll("[data-set-lang]").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.setLang === lang);
+        });
+        try { localStorage.setItem("jc_home_lang", lang); } catch (_) {}
+      }
+
+      document.querySelectorAll("[data-set-lang]").forEach(btn => {
+        btn.addEventListener("click", () => setLang(btn.dataset.setLang));
+      });
+
+      // Copy email
+      const copyBtn = document.getElementById("copy-email");
+      copyBtn.addEventListener("click", () => {
+        navigator.clipboard?.writeText("juncheng.wu@stu.xjtu.edu.cn").catch(() => {});
+        copyBtn.classList.add("copied");
+        copyBtn.textContent = currentLang === "zh" ? "已复制 ✓" : "Copied ✓";
+        setTimeout(() => {
+          copyBtn.classList.remove("copied");
+          copyBtn.textContent = currentLang === "zh" ? "复制" : "Copy";
+        }, 1600);
+      });
+
+      // Toggle BibTeX
+      document.querySelectorAll("[data-bib]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const box = document.getElementById(btn.dataset.bib);
+          if (box) box.classList.toggle("open");
+        });
+      });
+
+      document.querySelectorAll("[data-copy-bib]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const pre = document.querySelector("#" + btn.dataset.copyBib + " pre");
+          if (pre) navigator.clipboard?.writeText(pre.textContent).catch(() => {});
+          const old = btn.textContent;
+          btn.textContent = currentLang === "zh" ? "已复制 ✓" : "Copied ✓";
+          setTimeout(() => { btn.textContent = old; }, 1500);
+        });
+      });
+
+      // Lightbox
+      const lightbox = document.getElementById("lightbox");
+      document.getElementById("open-lightbox").addEventListener("click", () => lightbox.showModal());
+      document.getElementById("close-lightbox").addEventListener("click", () => lightbox.close());
+      lightbox.addEventListener("click", e => { if (e.target === lightbox) lightbox.close(); });
+
+      // Active section spy in top-nav
+      const navLinks = Array.from(document.querySelectorAll(".top-nav a"));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+      const observer = new IntersectionObserver(entries => {
+        for (const ent of entries) {
+          if (ent.isIntersecting) {
+            navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + ent.target.id));
+          }
+        }
+      }, { rootMargin: "-20% 0px -65% 0px" });
+      sections.forEach(sec => observer.observe(sec));
+
+      try {
+        const saved = localStorage.getItem("jc_home_lang");
+        if (saved === "zh" || saved === "en") setLang(saved);
+      } catch (_) {}
+    })();
+  </script>
 </body>
 </html>

@@ -8,7 +8,7 @@
   <meta property="og:title" content="JunCheng Wu | Xi'an Jiaotong University">
   <meta property="og:image" content="https://5junchen9.github.io/assets/portrait.png">
   <title>JunCheng Wu | Xi'an Jiaotong University</title>
-  <meta name="description" content="JunCheng Wu, undergraduate in Automation at Xi'an Jiaotong University.">
+  <meta name="description" content="JunCheng Wu studies robot learning, LiDAR–inertial localization and power integrity at Xi'an Jiaotong University.">
   <link rel="stylesheet" href="assets/template/minimal-light.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -17,7 +17,7 @@
   <div class="topbar" role="banner">
     <div class="topbar-inner">
       <a class="brand" href="#top" aria-label="Back to top">JW</a>
-      <nav class="top-nav" aria-label="Primary navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav>
+      <nav class="top-nav" aria-label="Primary navigation"><a href="#about">About</a><a href="#experience">Projects</a><a href="#research">Papers</a><a href="#contact">Contact</a></nav>
     </div>
   </div>
   <div class="wrapper">
@@ -28,22 +28,39 @@
         <p class="position">Undergraduate in Automation</p>
         <p class="affiliation">Xi'an Jiaotong University</p>
         <a class="email" href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a>
-        <div class="profile-links" aria-label="Main links"><a class="primary" href="https://5junchen9.github.io/assets/JunCheng_Wu_CV.pdf" target="_blank" rel="noreferrer">CV ↗</a><a href="mailto:juncheng.wu@stu.xjtu.edu.cn">Email ↗</a><a href="https://github.com/5junchen9" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+        <div class="profile-links" aria-label="Main links"><a class="primary" href="https://5junchen9.github.io/assets/JunCheng_Wu_CV.pdf" target="_blank" rel="noreferrer">CV</a><a href="mailto:juncheng.wu@stu.xjtu.edu.cn">Email</a><a href="https://github.com/5junchen9" target="_blank" rel="noreferrer">GitHub</a></div>
       </div>
-      <p class="profile-note">Learning, experiments,<br>and physical systems.</p>
+      <p class="profile-note">Robot learning<br>and power integrity.</p>
     </header>
     <section class="main-content">
       <div class="intro" id="about">
-        <p class="eyebrow">Personal homepage</p>
         <h2>About me</h2>
-        <p>I am an undergraduate student in <strong>Automation at Xi'an Jiaotong University</strong>. My research experience spans ultrasonic measurement of physical properties and the evaluation of platform-native AI workflows.</p>
-        <p id="interests">I am interested in <strong>machine learning for physical systems</strong>, particularly generalization and adaptation under changing conditions. Robot learning and learning-based control are areas I am exploring.</p>
-        <div class="interest-tags"><span>Physical systems</span><span>Generalization &amp; adaptation</span><span>Robot learning</span></div>
+        <p>I study <strong>Automation at Xi'an Jiaotong University</strong>. I am interested in how learning systems adapt when the physical conditions they encounter change.</p>
+        <p id="interests">In robotics, I study how a quadruped keeps its footing when depth frames arrive late or go missing. In electronic design, I ask how well a model can locate power hotspots when the layout or load changes.</p>
+      </div>
+      <div id="experience" class="content-block">
+        <div class="section-heading"><h2>Current projects</h2><span>December 2026</span></div>
+        <article class="experience-row">
+          <h3>Learning to climb stairs with depth and proprioception</h3>
+          <p class="experience-affiliation">Quadruped locomotion · ROBOCON, Xi'an Jiaotong University</p>
+          <p>I train locomotion policies in MuJoCo and replay matched trials with the same policy weights. Tracking foot contacts, joint limits and stops on the landing helps me pinpoint where a climb breaks down. I also test how a policy handles brief gaps in its depth stream.</p>
+          <div class="skill-tags"><span>Reinforcement learning</span><span>MuJoCo</span><span>mjlab</span></div>
+        </article>
+        <article class="experience-row">
+          <h3>Voltage drop and via power in electronic packages</h3>
+          <p>I compare learned models with numerical solvers for power distribution networks. I measure errors in pad-to-pad voltage drop and power dissipation in individual vias, then check whether each model identifies the via that dissipates the most power. I also measure how much time goes into preparing a new layout before the first prediction.</p>
+          <div class="skill-tags"><span>Power integrity</span><span>Graph learning</span><span>Numerical methods</span></div>
+        </article>
+        <article class="experience-row">
+          <h3>LiDAR–inertial localization</h3>
+          <p>I integrated a MID-360 LiDAR with FAST-LIO2 in ROS 2. I replay recorded point clouds and inertial measurements, pair poses by scan time and compare the reconstructed trajectory with the one recorded during field walks.</p>
+          <div class="skill-tags"><span>ROS 2</span><span>FAST-LIO2</span><span>Sensor fusion</span></div>
+        </article>
       </div>
       <div id="research" class="content-block">
-        <div class="section-heading"><h2>Research</h2><span>Publications &amp; manuscripts</span></div>
+        <div class="section-heading"><h2>Publications &amp; manuscripts</h2></div>
         <article class="paper featured">
-          <div class="paper-meta"><span class="badge">Manuscript</span><span>Under review at AAAI 2027</span></div>
+          <div class="paper-meta"><span class="badge">Manuscript</span><span>AAAI 2027 submission</span></div>
           <h3>FlowFerry: Generating and Evaluating Platform Native Workflows beyond Static Evaluation</h3>
           <p class="authors">Yiheng Bian, Jiayou Zhang, <strong>JunCheng Wu</strong>, Lingyun Wang, Jiancheng He, Yunpeng Song, Zhongmin Cai.</p>
           <div class="paper-body">
@@ -59,19 +76,15 @@
           <p class="publication-venue">7th IIR Conference on Thermophysical Properties and Transfer Processes of Refrigerants</p>
           <p class="paper-summary">Ultrasonic time-of-flight measurement for tracking transient refrigerant concentration in oil.</p>
           <div class="contribution"><span>My contribution</span><p>Theoretical validation of the experimental apparatus and construction and setup of the experimental instruments.</p></div>
-          <div class="paper-actions"><a class="paper-button" href="https://doi.org/10.18462/IIR.TPTPR2025.1120" target="_blank" rel="noreferrer">Read paper <span>↗</span></a><span class="doi-note">DOI: 10.18462/IIR.TPTPR2025.1120</span></div>
+          <div class="paper-actions"><a class="paper-button" href="https://doi.org/10.18462/IIR.TPTPR2025.1120" target="_blank" rel="noreferrer">Read paper</a><span class="doi-note">DOI: 10.18462/IIR.TPTPR2025.1120</span></div>
         </article>
-      </div>
-      <div id="experience" class="content-block">
-        <div class="section-heading"><h2>Engineering experience</h2><span>Ongoing work</span></div>
-        <article class="experience-row"><div class="experience-mark" aria-hidden="true">01</div><div><h3>Quadruped robot control</h3><p class="experience-affiliation">ROBOCON team · Xi'an Jiaotong University</p><p>Working on ROS 2 and MuJoCo control interfaces, joint-state and torque-command mapping, standing and damping control, and motion-policy integration.</p><p class="progress">Current stage: interface integration, policy adaptation, and simulation validation.</p><div class="skill-tags"><span>C++</span><span>ROS 2</span><span>MuJoCo</span></div></div></article>
       </div>
       <div id="education" class="content-block education">
         <div class="section-heading"><h2>Education</h2></div>
         <div class="education-row"><div><h3>Xi'an Jiaotong University</h3><p>B.Eng. in Automation</p></div><span>Expected June 2028</span></div>
         <p class="education-rank">Rank: 11 / 188 <span>(tied 10th · top 5.9%)</span></p>
       </div>
-      <div class="page-footer" id="contact"><p>Contact: <a href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a></p><p>Adapted from <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noreferrer">Minimal Light</a> · Updated October 2026</p></div>
+      <div class="page-footer" id="contact"><p>Contact: <a href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a></p><p>Adapted from <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noreferrer">Minimal Light</a> · Updated December 2026</p></div>
     </section>
   </div>
 </body>

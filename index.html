@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://5junchen9.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="JunCheng Wu | Xi'an Jiaotong University">
+  <meta property="og:title" content="Juncheng Wu | Xi'an Jiaotong University">
   <meta property="og:image" content="https://5junchen9.github.io/assets/portrait.png">
-  <title>JunCheng Wu | Xi'an Jiaotong University</title>
-  <meta name="description" content="JunCheng Wu studies robot learning, LiDAR–inertial localization and power integrity at Xi'an Jiaotong University.">
+  <title>Juncheng Wu | Xi'an Jiaotong University</title>
+  <meta name="description" content="Juncheng Wu studies robot learning, LiDAR–inertial localization and power integrity at Xi'an Jiaotong University.">
   <link rel="stylesheet" href="assets/template/minimal-light.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -22,20 +22,20 @@
   </div>
   <div class="wrapper">
     <header class="profile">
-      <a class="portrait-link" href="#about" aria-label="About JunCheng Wu"><img class="portrait" src="assets/portrait.png" width="200" height="250" alt="JunCheng Wu"></a>
+      <a class="portrait-link" href="#about" aria-label="About Juncheng Wu"><img class="portrait" src="assets/portrait.png" width="200" height="250" alt="Juncheng Wu"></a>
       <div class="identity">
-        <h1>JunCheng Wu <span lang="zh">吴俊成</span></h1>
+        <h1>Juncheng Wu <span lang="zh">吴俊成</span></h1>
         <p class="position">Undergraduate in Automation</p>
         <p class="affiliation">Xi'an Jiaotong University</p>
         <a class="email" href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a>
-        <div class="profile-links" aria-label="Main links"><a class="primary" href="https://5junchen9.github.io/assets/JunCheng_Wu_CV.pdf" target="_blank" rel="noreferrer">CV</a><a href="mailto:juncheng.wu@stu.xjtu.edu.cn">Email</a><a href="https://github.com/5junchen9" target="_blank" rel="noreferrer">GitHub</a></div>
+        <div class="profile-links" aria-label="Main links"><a class="primary" href="assets/JunCheng_Wu_CV.pdf" title="CV (PDF, Chinese, December 2026)" hreflang="zh-CN" type="application/pdf" target="_blank" rel="noreferrer">CV</a><a href="mailto:juncheng.wu@stu.xjtu.edu.cn">Email</a><a href="https://github.com/5junchen9" target="_blank" rel="noreferrer">GitHub</a></div>
       </div>
       <p class="profile-note">Robot learning<br>and power integrity.</p>
     </header>
     <section class="main-content">
       <div class="intro" id="about">
         <h2>About me</h2>
-        <p>I study <strong>Automation at Xi'an Jiaotong University</strong>. I am interested in how learning systems adapt when the physical conditions they encounter change.</p>
+        <p>I am an undergraduate in <strong>Automation at Xi'an Jiaotong University</strong>. I study how learning systems adapt to changes in their physical environment.</p>
         <p id="interests">In robotics, I study how a quadruped keeps its footing when depth frames arrive late or go missing. In electronic design, I ask how well a model can locate power hotspots when the layout or load changes.</p>
       </div>
       <div id="experience" class="content-block">
@@ -43,11 +43,12 @@
         <article class="experience-row">
           <h3>Learning to climb stairs with depth and proprioception</h3>
           <p class="experience-affiliation">Quadruped locomotion · ROBOCON, Xi'an Jiaotong University</p>
-          <p>I train locomotion policies in MuJoCo and replay matched trials with the same policy weights. Tracking foot contacts, joint limits and stops on the landing helps me pinpoint where a climb breaks down. I also test how a policy handles brief gaps in its depth stream.</p>
+          <p>I use DAgger and PPO to train a quadruped to negotiate obstacles in MuJoCo. I replay matched trials with the same policy weights to study the effects of missing depth frames. Tracking foot contacts, joint limits and stops on the landing helps me pinpoint where a climb breaks down.</p>
           <div class="skill-tags"><span>Reinforcement learning</span><span>MuJoCo</span><span>mjlab</span></div>
         </article>
         <article class="experience-row">
           <h3>Voltage drop and via power in electronic packages</h3>
+          <p class="experience-affiliation">AI for EDA · Project member, Prof. Tsung-Yi Ho’s group<br>The Chinese University of Hong Kong · Since October 2026</p>
           <p>I compare learned models with numerical solvers for power distribution networks. I measure errors in pad-to-pad voltage drop and power dissipation in individual vias, then check whether each model identifies the via that dissipates the most power. I also measure how much time goes into preparing a new layout before the first prediction.</p>
           <div class="skill-tags"><span>Power integrity</span><span>Graph learning</span><span>Numerical methods</span></div>
         </article>
@@ -82,7 +83,16 @@
       <div id="education" class="content-block education">
         <div class="section-heading"><h2>Education</h2></div>
         <div class="education-row"><div><h3>Xi'an Jiaotong University</h3><p>B.Eng. in Automation</p></div><span>Expected June 2028</span></div>
-        <p class="education-rank">Rank: 11 / 188 <span>(tied 10th · top 5.9%)</span></p>
+        <p class="education-rank">2025–2026 academic year · Average 93.32 · Rank 10/188</p>
+        <p>Previously studied Energy and Power Engineering at Xi'an Jiaotong University (2023–2025).</p>
+      </div>
+      <div class="content-block education" id="honors">
+        <div class="section-heading"><h2>Selected honors</h2></div>
+        <ul class="honors">
+          <li><strong>National First Prize</strong> · Challenge Cup, Artificial Intelligence Track, 2026</li>
+          <li><strong>Provincial Gold Award</strong> · Student Innovation and Entrepreneurship Competition, 2026</li>
+          <li><strong>Third Prize</strong> · Chinese Mathematics Competitions, 2025</li>
+        </ul>
       </div>
       <div class="page-footer" id="contact"><p>Contact: <a href="mailto:juncheng.wu@stu.xjtu.edu.cn">juncheng.wu@stu.xjtu.edu.cn</a></p><p>Adapted from <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noreferrer">Minimal Light</a> · Updated December 2026</p></div>
     </section>

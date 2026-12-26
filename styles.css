@@ -75,9 +75,10 @@ h3 { font-family:Arial,sans-serif; font-size:16px; font-weight:600; color:var(--
 .experience-row .experience-affiliation { font-size:14px; color:#536c7b; margin-bottom:9px; }
 .skill-tags span { color:#456074; font-size:13px; border:1px solid #cfdae2; border-radius:4px; padding:2px 8px; background:rgba(255,255,255,.35); }
 .education-row { display:flex; justify-content:space-between; gap:20px; }
-.education h3 { margin:0 0 4px; font-size:14px; } .education p { font-size:12px; color:#718391; margin-bottom:12px; }
+.honors { padding-left:18px; font-size:15px; color:#475c6b; } .honors li { margin-bottom:8px; }
+.education h3 { margin:0 0 4px; font-size:16px; } .education p { font-size:15px; color:#475c6b; margin-bottom:12px; }
 .education-row>span { font-size:12px; color:#8996a1; padding-top:4px; }
-.education-rank { font-size:11px!important; } .education-rank span { color:#94a0aa; }
+.education-rank { font-size:15px!important; color:#465d6b; } .education-rank span { color:#94a0aa; }
 .page-footer { border-top:1px solid var(--line); margin-top:34px; padding-top:18px; }
 .page-footer p { font-size:13px; color:#5a6d7b; margin-bottom:5px; }
 @media (max-width:1120px) and (min-width:961px) {
